@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="620" viewBox="0 0 1080 620" role="img" aria-labelledby="title desc" xml:lang="zh-CN">
+  <title id="title">公园选路练习 · 从花圃西侧到东侧</title>
+  <desc id="desc">北向上。起点向东100米至1号点，2号点在其正东240米。中间花圃禁止进入。北路向北绕100米，南路向南绕70米，南路中央有桥。2号点向东100米到终点。只许沿步道走。</desc>
+  <defs>
+    <pattern id="hatch" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(36)">
+      <path d="M0 0V14" stroke="#9b428f" stroke-width="4"/>
+    </pattern>
+    <g id="paths" fill="none" stroke-linejoin="round">
+      <path d="M100 320H300 M780 320H980 M300 120H780V460H300Z"/>
+    </g>
+    <g id="tree" stroke="#367644" fill="#fcfff6" stroke-width="3">
+      <circle r="8"/>
+    </g>
+    <style>
+      text {font-family:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",sans-serif; fill:#153931; text-anchor:middle}
+      .label {font-size:23px; font-weight:600}
+      .course text {fill:#902071; font-size:35px; font-weight:700}
+      .key text {font-size:21px; font-weight:500; text-anchor:start}
+    </style>
+  </defs>
+  <path fill="#fff" d="M0 0H1080V620H0Z"/>
+  <path fill="#fff0b0" d="M0 0H1080V550H0Z"/>
+  <path fill="#fff" d="M0 0H384L353 41 266 57 214 139 231 193 190 233 0 259Z M674 0H1080V282L981 264 964 204 842 178 819 94 741 67Z M0 404L157 387 215 450 222 486 353 526V550H0Z M707 550L743 507 828 486 861 434 951 402 1080 429V550Z"/>
+  <path fill="#aada9b" d="M0 0H299L227 38 180 38 159 116 182 166 104 208 0 199Z M764 0H1080V215L1014 204 990 163 868 125 862 80Z M0 434L128 430 172 466 162 517 241 550H0Z M794 550L856 519 890 452 969 442 1080 481V550Z"/>
+  <path fill="#71b98b" d="M0 523L46 467 104 476 120 550H0Z M1080 516L992 482 951 509 932 550H1080Z"/>
+  <g>
+    <use href="#tree" x="213" y="259"/><use href="#tree" x="174" y="245"/>
+    <use href="#tree" x="360" y="164"/><use href="#tree" x="688" y="62"/>
+    <use href="#tree" x="885" y="220"/><use href="#tree" x="924" y="216"/>
+    <use href="#tree" x="335" y="390"/><use href="#tree" x="258" y="396"/>
+    <use href="#tree" x="831" y="409"/><use href="#tree" x="700" y="502"/>
+  </g>
+  <path d="M539 391Q530 425 540 460T547 516" fill="none" stroke="#36a3c8" stroke-width="11"/>
+  <path d="M398 550Q409 513 456 518T523 504Q559 488 583 513T639 550Z" fill="#82d6ef" stroke="#248aa9" stroke-width="3"/>
+  <path d="M382 190H698V400H382Z" fill="#dfe9b3" stroke="#963687" stroke-width="4"/>
+  <path d="M382 190H698V400H382Z" fill="url(#hatch)"/>
+  <rect x="427" y="235" width="226" height="55" fill="#fffbef" rx="7"/>
+  <text class="label" x="540" y="271" style="fill:#70255f">花圃 · 禁止进入</text>
+  <use href="#paths" stroke="#544b3b" stroke-width="25" stroke-linecap="round"/>
+  <use href="#paths" stroke="#dfb981" stroke-width="20" stroke-linecap="round"/>
+  <path d="M516 447H564 M516 473H564" stroke="#182a23" stroke-width="5"/>
+  <path d="M516 447L510 441 M564 447L570 441 M516 473L510 479 M564 473L570 479" stroke="#182a23" stroke-width="4"/>
+  <g class="label">
+    <text x="540" y="89">北路</text>
+    <text x="397" y="506">南路</text>
+    <text x="603" y="437">小桥</text>
+  </g>
+  <g stroke="#902071" stroke-width="6" fill="none">
+    <path d="M140 320L80 285.36V354.64Z"/>
+    <circle cx="300" cy="320" r="36"/><circle cx="780" cy="320" r="36"/>
+    <circle cx="980" cy="320" r="34"/><circle cx="980" cy="320" r="23"/>
+    <path d="M140 320H264 M336 320H744 M816 320H946" stroke-width="5"/>
+  </g>
+  <g class="course">
+    <text x="250" y="282">1</text><text x="830" y="282">2</text>
+    <text x="101" y="398" style="font-size:23px">起点</text>
+    <text x="980" y="398" style="font-size:23px">终点</text>
+  </g>
+  <g>
+    <circle cx="83" cy="95" r="59" fill="#fff" fill-opacity=".94"/>
+    <text x="83" y="75" font-size="23" font-weight="700">N</text>
+    <path d="M83 83L101 131 83 121 65 131Z" fill="#153931"/><path d="M83 83L101 131 83 121Z" fill="#50856d"/>
+    <rect x="809" y="27" width="245" height="67" rx="10" fill="#fff" fill-opacity=".96"/>
+    <path d="M830 60H1030V70H830Z" fill="#fff" stroke="#153931" stroke-width="2"/>
+    <path d="M830 60H930V70H830Z" fill="#153931"/>
+    <g font-size="18" font-weight="600"><text x="830" y="52">0</text><text x="930" y="52">50</text><text x="1015" y="52">100 m</text></g>
+  </g>
+  <path d="M0 550H1080V620H0Z" fill="#f2f6ef"/>
+  <path d="M32 585H82" stroke="#544b3b" stroke-width="16"/><path d="M32 585H82" stroke="#dfb981" stroke-width="12"/>
+  <path d="M196 585H246" stroke="#902071" stroke-width="5"/>
+  <rect x="450" y="571" width="40" height="28" fill="url(#hatch)" stroke="#963687" stroke-width="2"/>
+  <rect x="642" y="575" width="41" height="20" fill="#82d6ef" stroke="#248aa9" stroke-width="2"/>
+  <g class="key">
+    <text x="98" y="592">步道</text>
+    <text x="262" y="592">访问顺序</text>
+    <text x="504" y="592">禁入区</text>
+    <text x="699" y="592">水域</text>
+    <text x="1048" y="592" style="text-anchor:end;fill:#476558;font-size:19px">教学示意图 · 虚构场地</text>
+  </g>
+</svg>
