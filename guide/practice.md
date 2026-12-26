@@ -83,4 +83,4 @@
 
 练习采用[美国定向协会的沿途核对和走过头识别方法](https://orienteeringusa.org/resources/training/)。图、点代码、距离、情节和计算均为本练习设定。
 
-[继续做情境自测 →](quiz.md)
+[换一张真实赛图练读图](beidou.md) · [继续做情境自测 →](quiz.md)
